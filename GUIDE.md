@@ -15,8 +15,8 @@
 
 ### Playing with friends
 **Do**
-- ✅ Press Check internet access in the Share tab before you invite anyone.
-- ✅ Use a tunnel if your internet provider blocks incoming connections.
+- ✅ Press Get a free address in the Share tab before you invite anyone. It works even if your router lets nobody in.
+- ✅ Verify your email at playit.gg if you made an account there. Friends may not get in before that.
 - ✅ Turn on "Only listed players can join" in the Players tab before you share the address.
 
 **Don't**
@@ -86,7 +86,8 @@ You can add files by dropping them in, and make, rename or delete them. Deleted 
 
 ## Friends and your own domain
 Open the **Share** tab.
-- **Check internet access** asks your router to open the port. If your provider shares one address between homes (CGNAT), use a tunnel and type its address in the same tab.
+- **Get a free address** gives friends an address that works from anywhere, through [playit.gg](https://playit.gg). You approve it once in your browser, as a guest or with an account. Your router and home address stay out of it. The app downloads playit's own program (8 MB) and runs it only while a server uses such an address. On a server for both Java and Bedrock, it carries the Java players only.
+- **Use my router instead** asks your router to open the port. It is a little faster, but many routers and internet providers don't allow it.
 - **On this PC**, join with `localhost`. On your home Wi-Fi, use the home network address in the **Share** tab.
 - **Custom domain**: type a domain you own, or a free one from duckdns.org, and add the records shown. Or save a Cloudflare or DuckDNS token in **App settings** and the app keeps the address up to date.
 - A made-up domain doesn't work: it leads to somebody else's computer, and Minecraft says "Connection timed out". The app checks your domain and only gives it to friends once it leads to your PC.
@@ -95,7 +96,7 @@ Open the **Share** tab.
 **Edit name and address**, next to the address at the top, changes the name, the coloured message in the server list, the server icon and the domain.
 
 ## Handing a server to someone else
-In the **Share** tab press **Send to a friend** and give them the code. They choose **New server**, then **Get a friend's server**. World, settings, mods and player lists go straight from your PC to theirs, encrypted, and the code works once. Keep the code window open until it's done. Your copy is paused until they send the server back the same way; it then continues in the same place, with your older copy in **Backups**. If your router can't be reached, use **Save as a file** or a tunnel.
+In the **Share** tab press **Send to a friend** and give them the code. They choose **New server**, then **Get a friend's server**. World, settings, mods and player lists go straight from your PC to theirs, encrypted, and the code works once. Keep the code window open until it's done. Your copy is paused until they send the server back the same way; it then continues in the same place, with your older copy in **Backups**. If your friend can't reach your PC directly, the encrypted data goes through the public relay of [Magic Wormhole](https://magic-wormhole.readthedocs.io), so no router setup is needed. You both need the newest Copperlight. For very big worlds, use **Save as a file** to be kind to the relay.
 
 ## World and Minecraft settings
 - **World** tab: time and weather, seed, a new world, your own world from a folder or zip, world border, and every game rule. Rules apply at once, or at the next start when the server is off.
