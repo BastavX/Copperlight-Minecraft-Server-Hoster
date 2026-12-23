@@ -1,7 +1,7 @@
 <p align="center"><img src="images/icon.png" width="112" alt="Copperlight icon"></p>
-<h1 align="center">Copperlight</h1>
-<p align="center">Host Minecraft servers on your own Windows PC, for Java and Bedrock.</p>
-<p align="center"><b><a href="https://github.com/BastavX/Copperlight/releases/latest/download/Copperlight.exe">Download Copperlight.exe</a></b> &nbsp;·&nbsp; <a href="GUIDE.md">Guide</a> &nbsp;·&nbsp; <a href="https://github.com/BastavX/Copperlight/issues">Report a problem</a></p>
+<h1 align="center">Copperlight: Native Minecraft Server Hoster</h1>
+<p align="center">Run Java and Bedrock servers on your own Windows PC. A real Windows app, with no website and nothing to install.</p>
+<p align="center"><b><a href="https://github.com/BastavX/Copperlight-Minecraft-Server-Hoster/releases/latest/download/Copperlight.exe">Download Copperlight.exe</a></b> &nbsp;·&nbsp; <a href="GUIDE.md">Guide</a> &nbsp;·&nbsp; <a href="https://github.com/BastavX/Copperlight-Minecraft-Server-Hoster/issues">Report a problem</a></p>
 
 ![A server's page](images/server.png)
 
@@ -25,7 +25,7 @@ Paste a webhook link and the app posts when the server starts, stops, sleeps or 
 ![Players card](images/discord-players.png)
 
 ## Install
-1. Download [Copperlight.exe](https://github.com/BastavX/Copperlight/releases/latest/download/Copperlight.exe) and put it in a folder of its own.
+1. Download [Copperlight.exe](https://github.com/BastavX/Copperlight-Minecraft-Server-Hoster/releases/latest/download/Copperlight.exe) and put it in a folder of its own.
 2. Open it. There is nothing to install.
 3. Windows may say it doesn't know the app, because the file isn't signed. Only continue if you downloaded it from this page: press **More info**, then **Run anyway**.
 

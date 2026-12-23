@@ -4,7 +4,7 @@ Copyright (c) 2026 BastavX. All rights reserved.
 You may download and use Copperlight for free.
 
 You may not sell it, publish changed copies of it, or present it as your own work.
-To share it, please link to https://github.com/BastavX/Copperlight
+To share it, please link to https://github.com/BastavX/Copperlight-Minecraft-Server-Hoster
 
 It is provided as it is, without any warranty. Keep your own backups of worlds you care about.
 
