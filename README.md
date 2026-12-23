@@ -10,7 +10,7 @@
 - **Easy start:** pick a preset and press Create. The app downloads the server and Java for you.
 - **Mods, plugins and modpacks:** search and install them inside the app.
 - **Backups and files:** automatic backups, and a file manager with a text editor.
-- **Friends:** a free address that works without touching your router, your own domain, crossplay for Bedrock players, and a way to hand the whole server to somebody else.
+- **Friends:** a free address that works without touching your router, your own domain, crossplay for Bedrock players, a way to hand the whole server to somebody else, and hosting together, so any friend can start the same world.
 - **See what happens:** players and their inventories, a live map, a lag finder and an uptime page.
 - **Saves power:** empty servers sleep and wake up when someone joins.
 

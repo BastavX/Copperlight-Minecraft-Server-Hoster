@@ -92,7 +92,11 @@ Open the **Share** tab.
 - **On this PC**, join with `localhost`. On your home Wi-Fi, use the home network address in the **Share** tab.
 - **Custom domain**: type a domain you own, or a free one from duckdns.org, and add the records shown. Or save a Cloudflare or DuckDNS token in **App settings** and the app keeps the address up to date.
 - A made-up domain doesn't work: it leads to somebody else's computer, and Minecraft says "Connection timed out". The app checks your domain and only gives it to friends once it leads to your PC.
-- **Host together** puts the world in a folder that syncs between PCs (OneDrive, Dropbox, a network folder), so a friend can host when you're away. Only one PC runs it at a time.
+- **Host together** lets any friend start the same world, without sending it each time. Only one PC runs it at a time.
+  1. The person with the newest world stops the server, presses **Choose shared folder** and picks an empty folder that you all share through Dropbox, OneDrive, Google Drive or a home network. Everyone needs permission to edit it.
+  2. Everyone else presses **New server**, then **Join a shared world**, and picks the same folder. Then they press **Get a free address** if they have none yet. A server you handed over before continues in the same place.
+  3. Whoever presses **Start** first hosts. The others see who is hosting and at which address in **Share**.
+  4. After stopping, leave the PC on until the folder has finished syncing. Everyone needs version 1.3 or newer.
 
 **Edit name and address**, next to the address at the top, changes the name, the coloured message in the server list, the server icon and the domain.
 
@@ -128,6 +132,9 @@ The **Tasks** tab runs announcements, commands, backups and restarts at set time
 **Guide** in the side bar lists what to do and what not to do.
 
 ## Themes
+- **Badge**: every server shows a coloured badge. Green means online and friends can join, yellow means starting or stopping, blue means asleep, red means crashed and grey means offline.
+- **Text size**: choose Normal, Large or Extra large in **App settings**.
+
 **Themes** in the side bar has nine moving themes, each in light and dark, and a maker for your own. The movement stops while another window is in front, and can be switched off.
 
 ## Low power
