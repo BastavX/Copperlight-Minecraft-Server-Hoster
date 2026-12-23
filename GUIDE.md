@@ -20,7 +20,7 @@
 - ✅ Turn on "Only listed players can join" in the Players tab before you share the address.
 
 **Don't**
-- ❌ Don't type a made-up domain. It leads to somebody else's computer and Minecraft says "Connection timed out".
+- ❌ Don't type a made-up domain or tunnel address. It leads to somebody else's computer and Minecraft says "Connection timed out".
 - ❌ Don't post your bare home address (numbers like 203.0.113.7) in public places. A domain or tunnel is safer.
 - ❌ Don't leave online-mode off on a server that strangers can reach. Anyone could join using your name.
 
@@ -87,6 +87,7 @@ You can add files by dropping them in, and make, rename or delete them. Deleted 
 ## Friends and your own domain
 Open the **Share** tab.
 - **Get a free address** gives friends an address that works from anywhere, through [playit.gg](https://playit.gg). You approve it once in your browser, as a guest or with an account. Your router and home address stay out of it. The app downloads playit's own program (8 MB) and runs it only while a server uses such an address. On a server for both Java and Bedrock, it carries the Java players only.
+- A tunnel address you already have goes under **Another tunnel**. Start the server first: the app only saves it if it really leads to your server. Typing a name there does not create an address.
 - **Use my router instead** asks your router to open the port. It is a little faster, but many routers and internet providers don't allow it.
 - **On this PC**, join with `localhost`. On your home Wi-Fi, use the home network address in the **Share** tab.
 - **Custom domain**: type a domain you own, or a free one from duckdns.org, and add the records shown. Or save a Cloudflare or DuckDNS token in **App settings** and the app keeps the address up to date.
