@@ -33,7 +33,7 @@ You need 64-bit Windows 10 or 11 and enough free memory for the server, about 2 
 
 Read [what to do and what not to do](GUIDE.md#what-to-do-and-what-not-to-do) before you invite friends.
 
-## Made by
+## Contributors
 - [BastavX](https://github.com/BastavX): idea, design choices and testing
 - [Claude](https://claude.com), an AI by Anthropic: code, pictures and guide
 
